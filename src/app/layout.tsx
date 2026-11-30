@@ -40,6 +40,7 @@ export default function RootLayout({
     <html lang="en" className={`${manrope.variable} font-sans scroll-smooth`}>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
+        <meta name="msvalidate.01" content="272D79AC4A3C8FFF93E7CA2A5E0232B8" />
       </head>
       <body className="flex flex-col min-h-screen bg-[#F2F5F5] text-[#172325] antialiased">
         <Navbar />
