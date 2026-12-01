@@ -41,6 +41,7 @@ export default function RootLayout({
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <meta name="msvalidate.01" content="272D79AC4A3C8FFF93E7CA2A5E0232B8" />
+        <meta name="google-site-verification" content="iXdy6Mp7Xgzn7uOtPQ57rh8w2mmJKnP1fQyhqg1Bjbc" />
       </head>
       <body className="flex flex-col min-h-screen bg-[#F2F5F5] text-[#172325] antialiased">
         <Navbar />
