@@ -36,7 +36,7 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="">
+    <div className="mb-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
