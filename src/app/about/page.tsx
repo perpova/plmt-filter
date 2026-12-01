@@ -79,7 +79,7 @@ export default function AboutPage() {
         }}
       />
       {/* Header Banner */}
-      <div className="bg-[#172325] text-white py-16 border-b border-[#1F7778]">
+      <div className="bg-[#172325] text-white py-16 border-b border-[#1F7778] mb-12">
         <div className="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 text-center max-w-3xl">
           <span className="text-xs font-bold text-[#D6A84F] uppercase tracking-wider bg-[#15595A] px-3.5 py-1 rounded-full border border-[#1F7778]">
             About Our Showroom
