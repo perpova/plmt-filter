@@ -213,7 +213,7 @@ export default async function CarDetailPage({ params }: PageProps) {
   };
 
   return (
-    <div className="bg-[#F2F5F5] py-8">
+    <div className="bg-[#F2F5F5] py-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
