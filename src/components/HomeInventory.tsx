@@ -135,7 +135,7 @@ export default function HomeInventory({ cars }: { cars: Car[] }) {
               <span className="text-xs font-bold uppercase tracking-wider bg-[#D6A84F] text-[#172325] px-3 py-1 rounded-full">
                 Visit Our Matara Showroom
               </span>
-              <h2 className="text-2xl sm:text-4xl font-extrabold leading-tight">
+              <h2 className="text-2xl sm:text-4xl text-[#fff] font-extrabold leading-tight">
                 Looking for a Specific Model or Vehicle Inspection?
               </h2>
               <p className="text-xs sm:text-base text-slate-200 leading-relaxed font-normal">
