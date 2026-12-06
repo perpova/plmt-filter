@@ -4,7 +4,7 @@ import { DEALERSHIP } from '@/data/dealership';
 import { MapPin, Phone, Mail, Clock, MessageSquare, Send, Building } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: `Contact ${DEALERSHIP.altName} in Matara | Phone & Location`,
+  title: `Contact Priyankara car sale in Matara | Phone & Location`,
   description:
     'Contact Priyankara Lanka Motor Traders (Pvt) Ltd (Priyankara Car Sale) at 60, Akuressa Road, Isadeen Town, Matara 81000. Hotline: 077 78 78 201, Tel: 041 22 32 282.',
   alternates: {
