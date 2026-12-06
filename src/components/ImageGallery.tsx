@@ -35,7 +35,7 @@ export default function ImageGallery({ images, carName, isSold }: ImageGalleryPr
       </div>
 
       {/* Thumbnails */}
-      <div className="flex gap-3 overflow-x-auto pb-2 scrollbar-thin">
+      <div className="flex gap-3 overflow-x-auto p-2 scrollbar-thin">
         {images.map((img, idx) => (
           <button
             key={idx}
