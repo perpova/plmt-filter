@@ -115,6 +115,8 @@ export default function NewHeroSection({car,cars}:CarCardProps) {
                       alt="Logo"
                       width={20}
                       height={20}
+                      fetchPriority="high"
+          loading="eager"
                       className="object-contain"
                     />
                   </div>
