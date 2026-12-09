@@ -21,7 +21,8 @@ export default function ImageGallery({ images, carName, isSold }: ImageGalleryPr
           alt={`${carName} photo at Priyankara Lanka Motor Traders Matara`}
           fill
           className="object-contain"
-          priority
+          fetchPriority="high"
+          loading="eager"
           sizes="(max-width: 1200px) 100vw, 60vw"
         />
         {/* Angled Red SOLD Tag */}
